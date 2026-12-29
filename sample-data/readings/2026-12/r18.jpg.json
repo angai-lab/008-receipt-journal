@@ -1,0 +1,21 @@
+{
+ "issuer": "サンプル運輸 集配センター",
+ "registration_no": "T9000022222206",
+ "date": "2026-12-18",
+ "total": 2420,
+ "payment": "現金",
+ "items": "図面 発送 2個",
+ "lines": [
+  {
+   "rate": 10,
+   "amount": 2420,
+   "amount_kind": "税込",
+   "tax": 220
+  }
+ ],
+ "suggestion": {
+  "account": "荷造運賃",
+  "reason": "図面の発送"
+ },
+ "unread": []
+}

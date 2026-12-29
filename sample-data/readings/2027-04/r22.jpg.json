@@ -1,0 +1,21 @@
+{
+ "issuer": "サンプル新聞 中央販売所",
+ "registration_no": "T9000027160474",
+ "date": "2027-04-05",
+ "total": 4900,
+ "payment": "現金",
+ "items": "新聞 4月分 定期購読",
+ "lines": [
+  {
+   "rate": 8,
+   "amount": 4900,
+   "amount_kind": "税込",
+   "tax": 362
+  }
+ ],
+ "suggestion": {
+  "account": "新聞図書費",
+  "reason": "新聞の定期購読"
+ },
+ "unread": []
+}

@@ -1,0 +1,21 @@
+{
+ "issuer": "サンプル書店",
+ "registration_no": "T9000007407402",
+ "date": "2026-12-07",
+ "total": 4180,
+ "payment": "現金",
+ "items": "構造設計の実務",
+ "lines": [
+  {
+   "rate": 10,
+   "amount": 4180,
+   "amount_kind": "税込",
+   "tax": 380
+  }
+ ],
+ "suggestion": {
+  "account": "新聞図書費",
+  "reason": "書店で、実務書"
+ },
+ "unread": []
+}

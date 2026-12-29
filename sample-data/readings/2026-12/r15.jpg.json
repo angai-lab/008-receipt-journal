@@ -1,0 +1,27 @@
+{
+ "issuer": "ギフトのさんぷる",
+ "registration_no": "T9000018518505",
+ "date": "2026-12-16",
+ "total": 11670,
+ "payment": "クレジット",
+ "items": "御歳暮 詰合せ 3箱、包装・のし",
+ "lines": [
+  {
+   "rate": 8,
+   "amount": 11340,
+   "amount_kind": "税込",
+   "tax": 840
+  },
+  {
+   "rate": 10,
+   "amount": 330,
+   "amount_kind": "税込",
+   "tax": 30
+  }
+ ],
+ "suggestion": {
+  "account": "接待交際費",
+  "reason": "御歳暮"
+ },
+ "unread": []
+}

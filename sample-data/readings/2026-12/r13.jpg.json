@@ -1,0 +1,27 @@
+{
+ "issuer": "サンプル薬局",
+ "registration_no": "T9000016049371",
+ "date": "2026-12-14",
+ "total": 3042,
+ "payment": "現金",
+ "items": "救急箱 補充セット、経口補水液 4本",
+ "lines": [
+  {
+   "rate": 10,
+   "amount": 2178,
+   "amount_kind": "税込",
+   "tax": 198
+  },
+  {
+   "rate": 8,
+   "amount": 864,
+   "amount_kind": "税込",
+   "tax": 64
+  }
+ ],
+ "suggestion": {
+  "account": "福利厚生費",
+  "reason": "救急箱の補充と経口補水液"
+ },
+ "unread": []
+}

@@ -1,0 +1,30 @@
+{
+ "issuer": "ギフトのさんぷる",
+ "registration_no": null,
+ "date": null,
+ "total": 11670,
+ "payment": "クレジット",
+ "items": "焼菓子 詰合せ、包装・のし",
+ "lines": [
+  {
+   "rate": 8,
+   "amount": 11340,
+   "amount_kind": "税込",
+   "tax": 840
+  },
+  {
+   "rate": 10,
+   "amount": 330,
+   "amount_kind": "税込",
+   "tax": 30
+  }
+ ],
+ "suggestion": {
+  "account": "接待交際費",
+  "reason": "のし付きの焼菓子の詰合せ"
+ },
+ "unread": [
+  "registration_no",
+  "date"
+ ]
+}

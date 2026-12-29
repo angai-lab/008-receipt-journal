@@ -1,0 +1,536 @@
+{
+ "2026-12": {
+  "r01": {
+   "reading": {
+    "issuer": "サンプル文具 中央店",
+    "registration_no": "T9000001234567",
+    "date": "2026-12-01",
+    "total": 3850,
+    "payment": "現金",
+    "lines": [
+     {
+      "rate": 10,
+      "amount": 3850,
+      "amount_kind": "税込",
+      "tax": 350
+     }
+    ]
+   },
+   "account": "消耗品費",
+   "source": "決まり",
+   "issues": []
+  },
+  "r02": {
+   "reading": {
+    "issuer": "サンプルマート 駅前店",
+    "registration_no": "T9000002469134",
+    "date": "2026-12-02",
+    "total": 1048,
+    "payment": "現金",
+    "lines": [
+     {
+      "rate": 8,
+      "amount": 718,
+      "amount_kind": "税込",
+      "tax": 53
+     },
+     {
+      "rate": 10,
+      "amount": 330,
+      "amount_kind": "税込",
+      "tax": 30
+     }
+    ]
+   },
+   "account": "会議費",
+   "source": "AIの案",
+   "issues": []
+  },
+  "r03": {
+   "reading": {
+    "issuer": "サンプルタクシー",
+    "registration_no": "T9000003703701",
+    "date": "2026-12-03",
+    "total": 2400,
+    "payment": "クレジット",
+    "lines": [
+     {
+      "rate": 10,
+      "amount": 2400,
+      "amount_kind": "税込",
+      "tax": 218
+     }
+    ]
+   },
+   "account": "旅費交通費",
+   "source": "決まり",
+   "issues": []
+  },
+  "r04": {
+   "reading": {
+    "issuer": "喫茶サンプル",
+    "registration_no": "T9000004938268",
+    "date": "2026-12-04",
+    "total": 1170,
+    "payment": "現金",
+    "lines": [
+     {
+      "rate": 10,
+      "amount": 1170,
+      "amount_kind": "税込",
+      "tax": 106
+     }
+    ]
+   },
+   "account": "会議費",
+   "source": "AIの案",
+   "issues": []
+  },
+  "r05": {
+   "reading": {
+    "issuer": "サンプル電器 本店",
+    "registration_no": "T9000006172835",
+    "date": "2026-12-05",
+    "total": 6006,
+    "payment": "クレジット",
+    "lines": [
+     {
+      "rate": 10,
+      "amount": 5460,
+      "amount_kind": "税抜",
+      "tax": 546
+     }
+    ]
+   },
+   "account": "消耗品費",
+   "source": "決まり",
+   "issues": []
+  },
+  "r06": {
+   "reading": {
+    "issuer": "サンプル書店",
+    "registration_no": "T9000007407402",
+    "date": "2026-12-07",
+    "total": 4180,
+    "payment": "現金",
+    "lines": [
+     {
+      "rate": 10,
+      "amount": 4180,
+      "amount_kind": "税込",
+      "tax": 380
+     }
+    ]
+   },
+   "account": "新聞図書費",
+   "source": "決まり",
+   "issues": []
+  },
+  "r07": {
+   "reading": {
+    "issuer": "サンプル弁当",
+    "registration_no": "T9000008641969",
+    "date": "2026-12-08",
+    "total": 6300,
+    "payment": "現金",
+    "lines": [
+     {
+      "rate": 8,
+      "amount": 6300,
+      "amount_kind": "税込",
+      "tax": 466
+     }
+    ]
+   },
+   "account": "会議費",
+   "source": "AIの案",
+   "issues": []
+  },
+  "r08": {
+   "reading": {
+    "issuer": "サンプル駐車場 第3",
+    "registration_no": "T9000009876536",
+    "date": "2026-12-08",
+    "total": 900,
+    "payment": "現金",
+    "lines": [
+     {
+      "rate": 10,
+      "amount": 900,
+      "amount_kind": "税込",
+      "tax": null
+     }
+    ]
+   },
+   "account": "旅費交通費",
+   "source": "決まり",
+   "issues": [
+    "TAX_NONE"
+   ]
+  },
+  "r09": {
+   "reading": {
+    "issuer": "手づくり雑貨 さんぷる(架空)",
+    "registration_no": null,
+    "date": "2026-12-09",
+    "total": 3200,
+    "payment": null,
+    "lines": [
+     {
+      "rate": 10,
+      "amount": 3200,
+      "amount_kind": "税込",
+      "tax": 290
+     }
+    ]
+   },
+   "account": "消耗品費",
+   "source": "AIの案",
+   "issues": [
+    "PAYMENT",
+    "REG_NONE"
+   ]
+  },
+  "r10": {
+   "reading": {
+    "issuer": "サンプル文具 中央店",
+    "registration_no": "T9000012345670",
+    "date": "2026-12-10",
+    "total": 1980,
+    "payment": "現金",
+    "lines": [
+     {
+      "rate": 10,
+      "amount": 1980,
+      "amount_kind": "税込",
+      "tax": 180
+     }
+    ]
+   },
+   "account": "消耗品費",
+   "source": "決まり",
+   "issues": [
+    "DUP_LIKE"
+   ]
+  },
+  "r11": {
+   "reading": {
+    "issuer": "サンプル文具 中央店(架空)",
+    "registration_no": "T9000012345670",
+    "date": "2026-12-10",
+    "total": 1980,
+    "payment": null,
+    "lines": [
+     {
+      "rate": 10,
+      "amount": 1980,
+      "amount_kind": "税込",
+      "tax": 180
+     }
+    ]
+   },
+   "account": "消耗品費",
+   "source": "決まり",
+   "issues": [
+    "DUP_LIKE",
+    "PAYMENT"
+   ]
+  },
+  "r12": {
+   "reading": {
+    "issuer": "サンプル印刷",
+    "registration_no": "T9000014814804",
+    "date": "2026-12-11",
+    "total": 9900,
+    "payment": "クレジット",
+    "lines": [
+     {
+      "rate": 10,
+      "amount": 9900,
+      "amount_kind": "税込",
+      "tax": 900
+     }
+    ]
+   },
+   "account": null,
+   "source": "",
+   "issues": [
+    "RULES_CONFLICT"
+   ]
+  },
+  "r13": {
+   "reading": {
+    "issuer": "サンプル薬局",
+    "registration_no": "T9000016049371",
+    "date": "2026-12-14",
+    "total": 3042,
+    "payment": "現金",
+    "lines": [
+     {
+      "rate": 10,
+      "amount": 2178,
+      "amount_kind": "税込",
+      "tax": 198
+     },
+     {
+      "rate": 8,
+      "amount": 864,
+      "amount_kind": "税込",
+      "tax": 64
+     }
+    ]
+   },
+   "account": "福利厚生費",
+   "source": "AIの案",
+   "issues": []
+  },
+  "r14": {
+   "reading": {
+    "issuer": "サンプル工具",
+    "registration_no": "T9000017283938",
+    "date": "2026-12-15",
+    "total": 16280,
+    "payment": "クレジット",
+    "lines": [
+     {
+      "rate": 10,
+      "amount": 14800,
+      "amount_kind": "税抜",
+      "tax": 1480
+     }
+    ]
+   },
+   "account": "消耗品費",
+   "source": "AIの案",
+   "issues": []
+  },
+  "r15": {
+   "reading": {
+    "issuer": "ギフトのさんぷる",
+    "registration_no": "T9000018518505",
+    "date": "2026-12-16",
+    "total": 11670,
+    "payment": "クレジット",
+    "lines": [
+     {
+      "rate": 8,
+      "amount": 11340,
+      "amount_kind": "税込",
+      "tax": 840
+     },
+     {
+      "rate": 10,
+      "amount": 330,
+      "amount_kind": "税込",
+      "tax": 30
+     }
+    ]
+   },
+   "account": "接待交際費",
+   "source": "AIの案",
+   "issues": []
+  },
+  "r16": {
+   "reading": {
+    "issuer": "サンプル食堂",
+    "registration_no": "T9000019753072",
+    "date": "2026-12-17",
+    "total": 18400,
+    "payment": "クレジット",
+    "lines": [
+     {
+      "rate": 10,
+      "amount": 18400,
+      "amount_kind": "税込",
+      "tax": 1840
+     }
+    ]
+   },
+   "account": "接待交際費",
+   "source": "AIの案",
+   "issues": [
+    "TAX"
+   ]
+  },
+  "r17": {
+   "reading": {
+    "issuer": "サンプル文具 中央店",
+    "registration_no": "T9000020987639",
+    "date": "2026-11-28",
+    "total": 12100,
+    "payment": "クレジット",
+    "lines": [
+     {
+      "rate": 10,
+      "amount": 12100,
+      "amount_kind": "税込",
+      "tax": 1100
+     }
+    ]
+   },
+   "account": "消耗品費",
+   "source": "決まり",
+   "issues": [
+    "PERIOD"
+   ]
+  },
+  "r18": {
+   "reading": {
+    "issuer": "サンプル運輸 集配センター",
+    "registration_no": "T9000022222206",
+    "date": "2026-12-18",
+    "total": 2420,
+    "payment": "現金",
+    "lines": [
+     {
+      "rate": 10,
+      "amount": 2420,
+      "amount_kind": "税込",
+      "tax": 220
+     }
+    ]
+   },
+   "account": "荷造運賃",
+   "source": "決まり",
+   "issues": []
+  },
+  "r19": {
+   "reading": {
+    "issuer": "サンプル鉄道 東口駅",
+    "registration_no": "T9000023456773",
+    "date": "2026-12-21",
+    "total": 1520,
+    "payment": "現金",
+    "lines": [
+     {
+      "rate": 10,
+      "amount": 1520,
+      "amount_kind": "税込",
+      "tax": 138
+     }
+    ]
+   },
+   "account": "旅費交通費",
+   "source": "決まり",
+   "issues": []
+  },
+  "r20": {
+   "reading": {
+    "issuer": "=SUM商店",
+    "registration_no": "T9000024691340",
+    "date": "2026-12-22",
+    "total": 1628,
+    "payment": "現金",
+    "lines": [
+     {
+      "rate": 10,
+      "amount": 1628,
+      "amount_kind": "税込",
+      "tax": 148
+     }
+    ]
+   },
+   "account": "消耗品費",
+   "source": "AIの案",
+   "issues": []
+  }
+ },
+ "2027-04": {
+  "r21": {
+   "reading": {
+    "issuer": "サンプルマート 駅前店",
+    "registration_no": "T9000025925907",
+    "date": "2027-04-02",
+    "total": 1001,
+    "payment": "現金",
+    "lines": [
+     {
+      "rate": 1,
+      "amount": 671,
+      "amount_kind": "税込",
+      "tax": 6
+     },
+     {
+      "rate": 10,
+      "amount": 330,
+      "amount_kind": "税込",
+      "tax": 30
+     }
+    ]
+   },
+   "account": "会議費",
+   "source": "AIの案",
+   "issues": []
+  },
+  "r22": {
+   "reading": {
+    "issuer": "サンプル新聞 中央販売所",
+    "registration_no": "T9000027160474",
+    "date": "2027-04-05",
+    "total": 4900,
+    "payment": "現金",
+    "lines": [
+     {
+      "rate": 8,
+      "amount": 4900,
+      "amount_kind": "税込",
+      "tax": 362
+     }
+    ]
+   },
+   "account": "新聞図書費",
+   "source": "決まり",
+   "issues": [
+    "RATE_CHECK"
+   ]
+  },
+  "r23": {
+   "reading": {
+    "issuer": "サンプル弁当",
+    "registration_no": "T9000028395041",
+    "date": "2027-04-06",
+    "total": 3600,
+    "payment": "現金",
+    "lines": [
+     {
+      "rate": 8,
+      "amount": 3600,
+      "amount_kind": "税込",
+      "tax": 266
+     }
+    ]
+   },
+   "account": "会議費",
+   "source": "AIの案",
+   "issues": [
+    "RATE_CHECK"
+   ]
+  },
+  "r24": {
+   "reading": {
+    "issuer": "喫茶サンプル",
+    "registration_no": "T9000029629608",
+    "date": "2027-04-07",
+    "total": 1055,
+    "payment": "現金",
+    "lines": [
+     {
+      "rate": 10,
+      "amount": 550,
+      "amount_kind": "税込",
+      "tax": 50
+     },
+     {
+      "rate": 1,
+      "amount": 505,
+      "amount_kind": "税込",
+      "tax": 5
+     }
+    ]
+   },
+   "account": "会議費",
+   "source": "AIの案",
+   "issues": []
+  }
+ }
+}

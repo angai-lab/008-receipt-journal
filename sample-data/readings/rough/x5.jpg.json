@@ -1,0 +1,24 @@
+{
+ "issuer": "サンプル印刷",
+ "registration_no": null,
+ "date": null,
+ "total": 9900,
+ "payment": "クレジット",
+ "items": "名刺 100枚 3名分",
+ "lines": [
+  {
+   "rate": 10,
+   "amount": 9900,
+   "amount_kind": "税込",
+   "tax": 900
+  }
+ ],
+ "suggestion": {
+  "account": "消耗品費",
+  "reason": "名刺の印刷"
+ },
+ "unread": [
+  "registration_no",
+  "date"
+ ]
+}

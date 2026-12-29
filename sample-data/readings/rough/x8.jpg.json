@@ -1,0 +1,21 @@
+{
+ "issuer": "サンプル食堂",
+ "registration_no": null,
+ "date": "2026-12-17",
+ "total": 18400,
+ "payment": "クレジット",
+ "items": null,
+ "lines": [
+  {
+   "rate": 10,
+   "amount": 18400,
+   "amount_kind": "税込",
+   "tax": null
+  }
+ ],
+ "suggestion": null,
+ "unread": [
+  "registration_no",
+  "tax"
+ ]
+}

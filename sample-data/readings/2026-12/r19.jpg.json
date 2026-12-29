@@ -1,0 +1,21 @@
+{
+ "issuer": "サンプル鉄道 東口駅",
+ "registration_no": "T9000023456773",
+ "date": "2026-12-21",
+ "total": 1520,
+ "payment": "現金",
+ "items": "乗車券",
+ "lines": [
+  {
+   "rate": 10,
+   "amount": 1520,
+   "amount_kind": "税込",
+   "tax": 138
+  }
+ ],
+ "suggestion": {
+  "account": "旅費交通費",
+  "reason": "乗車券"
+ },
+ "unread": []
+}

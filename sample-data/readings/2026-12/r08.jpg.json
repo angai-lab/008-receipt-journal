@@ -1,0 +1,21 @@
+{
+ "issuer": "サンプル駐車場 第3",
+ "registration_no": "T9000009876536",
+ "date": "2026-12-08",
+ "total": 900,
+ "payment": "現金",
+ "items": "駐車料金 2時間10分",
+ "lines": [
+  {
+   "rate": 10,
+   "amount": 900,
+   "amount_kind": "税込",
+   "tax": null
+  }
+ ],
+ "suggestion": {
+  "account": "旅費交通費",
+  "reason": "駐車料金"
+ },
+ "unread": []
+}

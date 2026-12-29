@@ -1,0 +1,20 @@
+{
+ "issuer": "手づくり雑貨 さんぷる(架空)",
+ "registration_no": null,
+ "date": "2026-12-09",
+ "total": 3200,
+ "payment": null,
+ "items": "展示用 小物",
+ "lines": [
+  {
+   "rate": 10,
+   "amount": 3200,
+   "amount_kind": "税込",
+   "tax": null
+  }
+ ],
+ "suggestion": null,
+ "unread": [
+  "tax"
+ ]
+}

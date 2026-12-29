@@ -1,0 +1,21 @@
+{
+ "issuer": "サンプル電器 本店",
+ "registration_no": "T9000006172835",
+ "date": "2026-12-05",
+ "total": 6006,
+ "payment": "クレジット",
+ "items": "USB ハブ、HDMI ケーブル",
+ "lines": [
+  {
+   "rate": 10,
+   "amount": 5460,
+   "amount_kind": "税抜",
+   "tax": 546
+  }
+ ],
+ "suggestion": {
+  "account": "消耗品費",
+  "reason": "パソコンの周辺用品"
+ },
+ "unread": []
+}

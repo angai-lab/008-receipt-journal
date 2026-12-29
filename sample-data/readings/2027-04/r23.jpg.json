@@ -1,0 +1,18 @@
+{
+ "issuer": "サンプル弁当",
+ "registration_no": "T9000028395041",
+ "date": "2027-04-06",
+ "total": 3600,
+ "payment": "現金",
+ "items": "幕の内弁当 4個",
+ "lines": [
+  {
+   "rate": 8,
+   "amount": 3600,
+   "amount_kind": "税込",
+   "tax": 266
+  }
+ ],
+ "suggestion": null,
+ "unread": []
+}

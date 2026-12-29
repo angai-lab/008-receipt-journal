@@ -1,0 +1,21 @@
+{
+ "issuer": "サンプルタクシー",
+ "registration_no": "T9000003703701",
+ "date": "2026-12-03",
+ "total": 2400,
+ "payment": "クレジット",
+ "items": "乗車料金",
+ "lines": [
+  {
+   "rate": 10,
+   "amount": 2400,
+   "amount_kind": "税込",
+   "tax": 218
+  }
+ ],
+ "suggestion": {
+  "account": "旅費交通費",
+  "reason": "タクシーの乗車料金"
+ },
+ "unread": []
+}

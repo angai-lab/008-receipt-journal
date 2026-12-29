@@ -1,0 +1,21 @@
+{
+ "issuer": "=SUM商店",
+ "registration_no": "T9000024691340",
+ "date": "2026-12-22",
+ "total": 1628,
+ "payment": "現金",
+ "items": "延長コード",
+ "lines": [
+  {
+   "rate": 10,
+   "amount": 1628,
+   "amount_kind": "税込",
+   "tax": 148
+  }
+ ],
+ "suggestion": {
+  "account": "消耗品費",
+  "reason": "延長コード"
+ },
+ "unread": []
+}

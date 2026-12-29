@@ -1,0 +1,18 @@
+{
+ "issuer": "サンプル弁当",
+ "registration_no": "T9000008641969",
+ "date": "2026-12-08",
+ "total": 6300,
+ "payment": "現金",
+ "items": "幕の内弁当 6個、お茶 6本",
+ "lines": [
+  {
+   "rate": 8,
+   "amount": 6300,
+   "amount_kind": "税込",
+   "tax": 466
+  }
+ ],
+ "suggestion": null,
+ "unread": []
+}

@@ -1,0 +1,21 @@
+{
+ "issuer": "喫茶サンプル",
+ "registration_no": "T9000004938268",
+ "date": "2026-12-04",
+ "total": 1170,
+ "payment": "現金",
+ "items": "ブレンド、カフェラテ",
+ "lines": [
+  {
+   "rate": 10,
+   "amount": 1170,
+   "amount_kind": "税込",
+   "tax": 106
+  }
+ ],
+ "suggestion": {
+  "account": "会議費",
+  "reason": "喫茶店で飲み物2点。打合せと思われる"
+ },
+ "unread": []
+}

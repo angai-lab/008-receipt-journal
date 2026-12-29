@@ -1,0 +1,21 @@
+{
+ "issuer": "サンプル文具 中央店",
+ "registration_no": "T9000001234567",
+ "date": "2026-12-01",
+ "total": 3850,
+ "payment": "現金",
+ "items": "コピー用紙 A4 5冊、ボールペン 黒 10本",
+ "lines": [
+  {
+   "rate": 10,
+   "amount": 3850,
+   "amount_kind": "税込",
+   "tax": 350
+  }
+ ],
+ "suggestion": {
+  "account": "消耗品費",
+  "reason": "文具店で、コピー用紙とボールペン"
+ },
+ "unread": []
+}

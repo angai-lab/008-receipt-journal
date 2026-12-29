@@ -1,0 +1,164 @@
+{
+ "x1": {
+  "from": "r02",
+  "reading": {
+   "issuer": "サンプルマート 駅前店",
+   "registration_no": "T9000002469134",
+   "date": "2026-12-02",
+   "total": 1048,
+   "payment": "現金",
+   "lines": [
+    {
+     "rate": 8,
+     "amount": 718,
+     "amount_kind": "税込",
+     "tax": 53
+    },
+    {
+     "rate": 10,
+     "amount": 330,
+     "amount_kind": "税込",
+     "tax": 30
+    }
+   ]
+  }
+ },
+ "x2": {
+  "from": "r05",
+  "reading": {
+   "issuer": "サンプル電器 本店",
+   "registration_no": "T9000006172835",
+   "date": "2026-12-05",
+   "total": 6006,
+   "payment": "クレジット",
+   "lines": [
+    {
+     "rate": 10,
+     "amount": 5460,
+     "amount_kind": "税抜",
+     "tax": 546
+    }
+   ]
+  }
+ },
+ "x3": {
+  "from": "r08",
+  "reading": {
+   "issuer": "サンプル駐車場 第3",
+   "registration_no": "T9000009876536",
+   "date": "2026-12-08",
+   "total": 900,
+   "payment": "現金",
+   "lines": [
+    {
+     "rate": 10,
+     "amount": 900,
+     "amount_kind": "税込",
+     "tax": null
+    }
+   ]
+  }
+ },
+ "x4": {
+  "from": "r09",
+  "reading": {
+   "issuer": "手づくり雑貨 さんぷる(架空)",
+   "registration_no": null,
+   "date": "2026-12-09",
+   "total": 3200,
+   "payment": null,
+   "lines": [
+    {
+     "rate": 10,
+     "amount": 3200,
+     "amount_kind": "税込",
+     "tax": 290
+    }
+   ]
+  }
+ },
+ "x5": {
+  "from": "r12",
+  "reading": {
+   "issuer": "サンプル印刷",
+   "registration_no": "T9000014814804",
+   "date": "2026-12-11",
+   "total": 9900,
+   "payment": "クレジット",
+   "lines": [
+    {
+     "rate": 10,
+     "amount": 9900,
+     "amount_kind": "税込",
+     "tax": 900
+    }
+   ]
+  }
+ },
+ "x6": {
+  "from": "r13",
+  "reading": {
+   "issuer": "サンプル薬局",
+   "registration_no": "T9000016049371",
+   "date": "2026-12-14",
+   "total": 3042,
+   "payment": "現金",
+   "lines": [
+    {
+     "rate": 10,
+     "amount": 2178,
+     "amount_kind": "税込",
+     "tax": 198
+    },
+    {
+     "rate": 8,
+     "amount": 864,
+     "amount_kind": "税込",
+     "tax": 64
+    }
+   ]
+  }
+ },
+ "x7": {
+  "from": "r15",
+  "reading": {
+   "issuer": "ギフトのさんぷる",
+   "registration_no": "T9000018518505",
+   "date": "2026-12-16",
+   "total": 11670,
+   "payment": "クレジット",
+   "lines": [
+    {
+     "rate": 8,
+     "amount": 11340,
+     "amount_kind": "税込",
+     "tax": 840
+    },
+    {
+     "rate": 10,
+     "amount": 330,
+     "amount_kind": "税込",
+     "tax": 30
+    }
+   ]
+  }
+ },
+ "x8": {
+  "from": "r16",
+  "reading": {
+   "issuer": "サンプル食堂",
+   "registration_no": "T9000019753072",
+   "date": "2026-12-17",
+   "total": 18400,
+   "payment": "クレジット",
+   "lines": [
+    {
+     "rate": 10,
+     "amount": 18400,
+     "amount_kind": "税込",
+     "tax": 1840
+    }
+   ]
+  }
+ }
+}

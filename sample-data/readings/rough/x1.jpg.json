@@ -1,0 +1,27 @@
+{
+ "issuer": "サンプルマート 駅前店",
+ "registration_no": "T9000002469134",
+ "date": "2026-12-02",
+ "total": 1048,
+ "payment": "現金",
+ "items": "緑茶 2L、来客用 菓子 ほか",
+ "lines": [
+  {
+   "rate": 8,
+   "amount": 718,
+   "amount_kind": "税込",
+   "tax": 53
+  },
+  {
+   "rate": 10,
+   "amount": 330,
+   "amount_kind": "税込",
+   "tax": 30
+  }
+ ],
+ "suggestion": {
+  "account": "会議費",
+  "reason": "来客用の菓子とお茶、紙コップ"
+ },
+ "unread": []
+}

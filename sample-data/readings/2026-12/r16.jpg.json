@@ -1,0 +1,21 @@
+{
+ "issuer": "サンプル食堂",
+ "registration_no": "T9000019753072",
+ "date": "2026-12-17",
+ "total": 18400,
+ "payment": "クレジット",
+ "items": "会食 4名",
+ "lines": [
+  {
+   "rate": 10,
+   "amount": 18400,
+   "amount_kind": "税込",
+   "tax": 1840
+  }
+ ],
+ "suggestion": {
+  "account": "接待交際費",
+  "reason": "会食 4名"
+ },
+ "unread": []
+}

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "receipt-journal"
+version = "0.1.0"
+description = "AI が写した領収書の控えを確かめ、仕訳の候補を作り、人が承認した分だけを取り込み用の CSV にするローカルのツール"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+# defusedxml: 入れておくと openpyxl が自動で使い、細工された XML からブックの読み込みを守る
+dependencies = ["openpyxl>=3.1.5,<4", "defusedxml>=0.7.1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+samples = ["pillow>=11"]
+
+[project.scripts]
+receipt-journal = "receipt_journal.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

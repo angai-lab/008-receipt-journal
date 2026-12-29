@@ -1,0 +1,21 @@
+{
+ "issuer": "サンプル文具 中央店",
+ "registration_no": "T9000012345670",
+ "date": "2026-12-10",
+ "total": 1980,
+ "payment": "現金",
+ "items": "封筒 角2 100枚、付箋",
+ "lines": [
+  {
+   "rate": 10,
+   "amount": 1980,
+   "amount_kind": "税込",
+   "tax": 180
+  }
+ ],
+ "suggestion": {
+  "account": "消耗品費",
+  "reason": "文具店で、封筒と付箋"
+ },
+ "unread": []
+}

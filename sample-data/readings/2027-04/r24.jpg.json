@@ -1,0 +1,27 @@
+{
+ "issuer": "喫茶サンプル",
+ "registration_no": "T9000029629608",
+ "date": "2027-04-07",
+ "total": 1055,
+ "payment": "現金",
+ "items": "ブレンド、持帰り 焼菓子",
+ "lines": [
+  {
+   "rate": 10,
+   "amount": 550,
+   "amount_kind": "税込",
+   "tax": 50
+  },
+  {
+   "rate": 1,
+   "amount": 505,
+   "amount_kind": "税込",
+   "tax": 5
+  }
+ ],
+ "suggestion": {
+  "account": "会議費",
+  "reason": "喫茶店で飲み物と焼菓子。打合せと思われる"
+ },
+ "unread": []
+}

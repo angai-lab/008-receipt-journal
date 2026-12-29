@@ -1,0 +1,74 @@
+# 見本の会社: サンプル設計事務所(架空)。科目と税区分の名前は、使っている会計ソフトに合わせて書きかえる。
+accounts = ["消耗品費", "旅費交通費", "会議費", "接待交際費", "新聞図書費", "福利厚生費", "荷造運賃", "広告宣伝費", "支払手数料"]
+
+# 税率の表。from から to までの日付に、その税率があり得る。check を書くと、その税率は毎回人に回す。
+[[tax_rates]]
+rate = 10
+from = 2019-10-01
+tax_class = "課税仕入 10%"
+
+[[tax_rates]]
+rate = 8
+from = 2019-10-01
+to = 2027-03-31
+tax_class = "課税仕入 8%(軽減)"
+
+[[tax_rates]]
+rate = 1
+from = 2027-04-01
+to = 2029-03-31
+tax_class = "課税仕入 1%(軽減)"
+
+[[tax_rates]]
+rate = 8
+from = 2027-04-01
+to = 2029-03-31
+tax_class = "課税仕入 8%(軽減)"
+check = "2027年4月からの2年間、飲食料品は1%。新聞の定期購読と、一定の定期供給・通信販売は8%のまま。どちらかを確かめる"
+
+[[tax_rates]]
+rate = 8
+from = 2029-04-01
+tax_class = "課税仕入 8%(軽減)"
+
+# 会社の決まり。店の名前か品名に、その言葉があれば、その科目にする。
+[[rules]]
+issuer = "サンプル文具"
+account = "消耗品費"
+[[rules]]
+issuer = "サンプル電器"
+account = "消耗品費"
+[[rules]]
+issuer = "サンプルタクシー"
+account = "旅費交通費"
+[[rules]]
+issuer = "サンプル鉄道"
+account = "旅費交通費"
+[[rules]]
+issuer = "駐車場"
+account = "旅費交通費"
+[[rules]]
+issuer = "サンプル書店"
+account = "新聞図書費"
+[[rules]]
+items = "新聞"
+account = "新聞図書費"
+[[rules]]
+issuer = "サンプル運輸"
+account = "荷造運賃"
+[[rules]]
+issuer = "サンプル印刷"
+account = "広告宣伝費"
+[[rules]]
+items = "名刺"
+account = "消耗品費"
+
+# 領収書に印字された支払方法 → 貸方の科目
+[payments]
+"現金" = "現金"
+"クレジット" = "未払金"
+
+[export]
+encoding = "utf-8-sig"   # 会計ソフトが Shift_JIS を求めるなら "cp932"
+# 左が書き出しの見出し、右が中身。中身は date / debit / tax_class / amount / tax / credit / issuer / items / registration_no / receipt / memo
+columns = [["取引日", "date"], ["借方科目", "debit"], ["税区分", "tax_class"], ["金額(税込)", "amount"], ["うち消費税", "tax"], ["貸方科目", "credit"], ["取引先", "issuer"], ["摘要", "items"], ["登録番号", "registration_no"], ["領収書", "receipt"], ["確認メモ", "memo"]]

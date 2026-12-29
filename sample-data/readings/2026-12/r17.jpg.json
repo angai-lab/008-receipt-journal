@@ -1,0 +1,21 @@
+{
+ "issuer": "サンプル文具 中央店",
+ "registration_no": "T9000020987639",
+ "date": "2026-11-28",
+ "total": 12100,
+ "payment": "クレジット",
+ "items": "トナー 黒",
+ "lines": [
+  {
+   "rate": 10,
+   "amount": 12100,
+   "amount_kind": "税込",
+   "tax": 1100
+  }
+ ],
+ "suggestion": {
+  "account": "消耗品費",
+  "reason": "文具店で、トナー"
+ },
+ "unread": []
+}
