@@ -21,6 +21,8 @@
 ## 入れる
 Python 3.11 以上が要ります。
 ```sh
+git clone https://github.com/angai-lab/008-receipt-journal.git
+cd 008-receipt-journal
 python3 --version
 python3 -m venv .venv
 .venv/bin/pip install -e .
@@ -44,7 +46,15 @@ python3 -m venv .venv
 確認の表: sample-data/out/2026-12/review.xlsx
 決定が要るもの: 20 枚
 ```
-`review.xlsx` を開き、`sample-data/inbox/2026-12/` の領収書と見比べて、緑の欄を書きます。終わったら Excel を閉じて、端末で承認します。
+記号の意味は、表の「見ること」の欄に日本語で出ます。人の決定が残っているあいだは、終了コードが 1 になります(エラーではありません。止まったときは 2)。
+
+`review.xlsx` を開き、`sample-data/inbox/2026-12/` の領収書と見比べて、緑の欄を書きます。「そのほか」も含めて、全部の行に要ります。
+
+- **決定**: 採用(CSV に出す)・保留(次にまた出る)・手入力(会計ソフトに人が入れる)・除外(経費にしない)
+- **科目(決定)・支払(決定)**: 候補が空のとき、または候補と違うものにするとき
+- **確認メモ**: 要確認を採用するときに、理由を一言
+
+終わったら Excel を閉じて、端末で承認します。
 ```sh
 .venv/bin/receipt-journal approve 2026-12 --by 自分の名前 --dir sample-data
 ```
